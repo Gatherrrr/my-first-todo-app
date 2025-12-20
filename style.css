@@ -101,3 +101,9 @@ span {
     background-color: #ff4d4f;
     color: white;
 }
+.footer-text {
+    text-align: center;
+    font-size: 12px;
+    color: #999;
+    margin-top: 20px;
+}
