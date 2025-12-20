@@ -1,0 +1,103 @@
+/* 基础页面设置 */
+body {
+    background-color: #f0f2f5; /* 浅灰色背景 */
+    font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    display: flex;
+    justify-content: center;   /* 水平居中 */
+    padding-top: 60px;
+    margin: 0;
+}
+
+/* 白色的主卡片容器 */
+.container {
+    background: white;
+    width: 380px;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #1a1a1a;
+    margin-bottom: 25px;
+}
+
+/* 输入框区域布局 */
+.input-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+input#todo-input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 2px solid #e8e8e8;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input#todo-input:focus {
+    border-color: #007bff;
+}
+
+button#add-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button#add-button:hover {
+    background-color: #0056b3;
+}
+
+/* 列表样式 */
+ul#todo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+/* 关键：已完成任务的样式 */
+.completed {
+    text-decoration: line-through; /* 划线效果 */
+    color: #bfbfbf;                /* 颜色变淡 */
+}
+
+span {
+    flex: 1;
+    cursor: pointer;
+    font-size: 16px;
+    color: #444;
+}
+
+/* 删除按钮样式 */
+.delete-btn {
+    background-color: #fff1f0;
+    color: #ff4d4f;
+    border: 1px solid #ffccc7;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background-color: #ff4d4f;
+    color: white;
+}

@@ -2,27 +2,24 @@
 <html lang="zh">
 <head>
     <meta charset="UTF-8">
-    <title>待办事项列表</title>
-    <style>
-        /* 简单 CSS 样式 */
-        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; }
-        .completed { text-decoration: line-through; color: #aaa; }
-    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScript 待办清单</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>我的待办清单</h1>
-    <div class="input-container">
-        <input type="text" id="todo-input" placeholder="输入新的待办事项">
-        <button id="add-button">添加</button>
-    </div>
-    
-    <ul id="todo-list">
-        <li class="todo-item">
-            <span>学习 JavaScript</span>
-            <button class="delete-btn">删除</button>
-        </li>
-    </ul>
 
-    <script src="app.js"></script>
+    <div class="container">
+        <h1>我的待办清单</h1>
+        
+        <div class="input-group">
+            <input type="text" id="todo-input" placeholder="输入新的待办事项...">
+            <button id="add-button">添加任务</button>
+        </div>
+        
+        <ul id="todo-list">
+            </ul>
+    </div>
+
+    <script src="app.js" type="module"></script>
 </body>
 </html>
